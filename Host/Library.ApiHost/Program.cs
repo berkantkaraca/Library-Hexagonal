@@ -1,4 +1,8 @@
 
+using Library.Application.DependencyResolvers;
+using Library.Persistence.DependencyResolvers;
+using Library.WebApi.Controllers;
+
 namespace Library.ApiHost
 {
     public class Program
@@ -12,9 +16,10 @@ namespace Library.ApiHost
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
 
-
-
-
+            builder.Services.AddHandlerService();
+            builder.Services.AddMapperService();
+            builder.Services.AddDbContextServices();
+            builder.Services.AddRepositoryServices();
 
             var app = builder.Build();
 
