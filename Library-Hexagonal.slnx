@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/Library.Application/Library.Application.csproj" Id="c954cd53-30ac-43fb-9ffc-21efb273ab85" />
+    <Project Path="Core/Library.Domain/Library.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Host/">
+    <Project Path="Host/Library.ApiHost/Library.ApiHost.csproj" Id="66865dc7-7a40-4d31-a8b9-804c5fd1537d" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/Library.Persistence/Library.Persistence.csproj" Id="a19f4486-83b6-4793-9080-dd6e6518a357" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/Library.WebApi/Library.WebApi.csproj" Id="4c82b6ec-c05a-4088-b7e5-7f43dd2ba729" />
+  </Folder>
+</Solution>
